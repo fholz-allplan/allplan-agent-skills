@@ -1,0 +1,885 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2005/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <DataSources>
+    <DataSource Name="DummyDataSource">
+      <rd:DataSourceID>58c077ef-da67-445a-8cc2-60008c49a79b</rd:DataSourceID>
+      <ConnectionProperties>
+        <DataProvider>ALLPLAN</DataProvider>
+        <ConnectString>
+        </ConnectString>
+      </ConnectionProperties>
+    </DataSource>
+  </DataSources>
+  <InteractiveHeight>27.94cm</InteractiveHeight>
+  <InteractiveWidth>21.59cm</InteractiveWidth>
+  <ReportParameters>
+    <ReportParameter Name="Project_Name">
+      <DataType>String</DataType>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>@405@</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Edited_By">
+      <DataType>String</DataType>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>@20@</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Company_Name">
+      <DataType>String</DataType>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>@410@</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Company_Address">
+      <DataType>String</DataType>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>@411@</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Date">
+      <DataType>DateTime</DataType>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>@401@</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Time">
+      <DataType>String</DataType>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>@402@</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Company_Logo">
+      <DataType>String</DataType>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>@70@</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Telephone_Number">
+      <DataType>String</DataType>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>@302@</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="E_Mail">
+      <DataType>String</DataType>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>@69@</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="PageNo_1">
+      <DataType>Integer</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>1</Value>
+        </Values>
+      </DefaultValue>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>Here you can enter the no. of the first page</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Display_Logo">
+      <DataType>Boolean</DataType>
+      <DefaultValue>
+        <Values>
+          <Value>True</Value>
+        </Values>
+      </DefaultValue>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>Here you can hide the company logo</Prompt>
+    </ReportParameter>
+    <ReportParameter Name="Note">
+      <DataType>String</DataType>
+      <DefaultValue>
+        <Values>
+          <Value/>
+        </Values>
+      </DefaultValue>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>Comment</Prompt>
+    </ReportParameter>
+  </ReportParameters>
+  <PageWidth>21.59cm</PageWidth>
+  <PageHeight>27.94cm</PageHeight>
+  <LeftMargin>1.27cm</LeftMargin>
+  <RightMargin>1.27cm</RightMargin>
+  <TopMargin>1cm</TopMargin>
+  <BottomMargin>1cm</BottomMargin>
+  <DataSets>
+    <DataSet Name="AllplanReport">
+      <Fields>
+        <Field Name="BarSize">
+          <DataField>BarSize</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Diameter">
+          <DataField>Diameter</DataField>
+          <rd:TypeName>System.Double</rd:TypeName>
+        </Field>
+        <Field Name="Grade">
+          <DataField>Grade</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Qty">
+          <DataField>Qty</DataField>
+          <rd:TypeName>System.Int32</rd:TypeName>
+        </Field>
+        <Field Name="TotalLength">
+          <DataField>TotalLength</DataField>
+          <rd:TypeName>System.Double</rd:TypeName>
+        </Field>
+        <Field Name="TotalWeight">
+          <DataField>TotalWeight</DataField>
+          <rd:TypeName>System.Double</rd:TypeName>
+        </Field>
+        <Field Name="JobID">
+          <DataField>JobID</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="Release">
+          <DataField>Release</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="EndPrep">
+          <DataField>EndPrep</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+        <Field Name="ItemDesc">
+          <DataField>ItemDesc</DataField>
+          <rd:TypeName>System.String</rd:TypeName>
+        </Field>
+      </Fields>
+      <Query>
+        <DataSourceName>DummyDataSource</DataSourceName>
+        <CommandText>
+          SELECT
+            @785@[Name=BarSize],
+            @759@[Name=Diameter],
+            @495@[Name=Grade],
+            @766@[Name=Qty],
+            @760@[Name=TotalLength|Dim=3],
+            @765@[Name=TotalWeight],
+            @991@[Name=JobID],
+            @18116@[Name=Release],
+            @1003@[Name=EndPrep],
+            @1448@[Name=ItemDesc]
+          FROM [ENGINEERING,Filter=@793@,ListNr=4875]
+        </CommandText>
+      </Query>
+      <rd:DataSetInfo>
+        <rd:DataSetName>AllplanReport</rd:DataSetName>
+        <rd:TableName>Room</rd:TableName>
+        <rd:TableAdapterName>
+        </rd:TableAdapterName>
+        <rd:TableAdapterFillMethod>
+        </rd:TableAdapterFillMethod>
+        <rd:TableAdapterGetDataMethod>
+        </rd:TableAdapterGetDataMethod>
+      </rd:DataSetInfo>
+    </DataSet>
+  </DataSets>
+  <Author>Allplan reports project</Author>
+  <Width>19.05cm</Width>
+  <Body>
+    <ReportItems>
+      <Table Name="Table">
+        <DataSetName>AllplanReport</DataSetName>
+        <TableGroups>
+          <TableGroup>
+            <Grouping Name="grpRelease">
+              <GroupExpressions>
+                <GroupExpression>=Fields!Release.Value</GroupExpression>
+              </GroupExpressions>
+            </Grouping>
+            <Sorting>
+              <SortBy>
+                <SortExpression>=Fields!Release.Value</SortExpression>
+                <Direction>Ascending</Direction>
+              </SortBy>
+            </Sorting>
+            <Header>
+              <TableRows>
+            <TableRow>
+              <TableCells>
+                <TableCell><ColSpan>8</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="tb170">
+                      <Style><BackgroundColor>#D9D9D9</BackgroundColor>
+                        <FontSize>8pt</FontSize><FontWeight>700</FontWeight>
+                        <TextAlign>Left</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>="RELEASE: " &amp; Fields!Release.Value</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+              </TableCells>
+              <Height>0.5cm</Height>
+            </TableRow>
+              </TableRows>
+            </Header>
+            <Footer>
+              <TableRows>
+            <TableRow>
+              <TableCells>
+                <TableCell><ColSpan>2</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="tb171">
+                      <Style><BorderStyle><Top>Solid</Top></BorderStyle>
+                        <FontSize>8pt</FontSize><FontWeight>700</FontWeight>
+                        <TextAlign>Right</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>Release subtotal:</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="tb172">
+                      <Style><BorderStyle><Top>Solid</Top></BorderStyle>
+                        <FontSize>8pt</FontSize><FontWeight>700</FontWeight><Format>#,##0</Format>
+                        <TextAlign>Right</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=Sum(Fields!Qty.Value)</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell><ColSpan>2</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="tb173">
+                      <Style><BorderStyle><Top>Solid</Top></BorderStyle>
+                        <FontSize>8pt</FontSize>
+                        <TextAlign>Left</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value></Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="tb174">
+                      <Style><BorderStyle><Top>Solid</Top></BorderStyle>
+                        <FontSize>8pt</FontSize><FontWeight>700</FontWeight><Format>#,##0.0</Format>
+                        <TextAlign>Right</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=Sum(Fields!TotalWeight.Value)*2.20462262</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell><ColSpan>2</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="tb175">
+                      <Style><BorderStyle><Top>Solid</Top></BorderStyle>
+                        <FontSize>8pt</FontSize>
+                        <TextAlign>Left</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value></Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+              </TableCells>
+              <Height>0.5cm</Height>
+            </TableRow>
+              </TableRows>
+            </Footer>
+          </TableGroup>
+        </TableGroups>
+        <Details>
+          <TableRows>
+            <TableRow>
+              <TableCells>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="tb181">
+                      <Style>
+                        <FontSize>8pt</FontSize>
+                        <TextAlign>Left</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=Fields!BarSize.Value</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="tb182">
+                      <Style>
+                        <FontSize>8pt</FontSize>
+                        <TextAlign>Left</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=Fields!Grade.Value</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="tb183">
+                      <Style>
+                        <FontSize>8pt</FontSize><Format>#,##0</Format>
+                        <TextAlign>Right</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=Fields!Qty.Value</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="tb184">
+                      <Style>
+                        <FontSize>8pt</FontSize>
+                        <TextAlign>Right</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=IIf((Fields!TotalLength.Value/IIf(Fields!Qty.Value=0,1,Fields!Qty.Value))&lt;=0,"",CStr(Math.Floor(Math.Round((Fields!TotalLength.Value/IIf(Fields!Qty.Value=0,1,Fields!Qty.Value))/0.0254*2)/24)) &amp; "'-" &amp; CStr(Math.Floor((Math.Round((Fields!TotalLength.Value/IIf(Fields!Qty.Value=0,1,Fields!Qty.Value))/0.0254*2) Mod 24)/2)) &amp; IIf((Math.Round((Fields!TotalLength.Value/IIf(Fields!Qty.Value=0,1,Fields!Qty.Value))/0.0254*2) Mod 2)=1," 1/2","") &amp; Chr(34))</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="tb185">
+                      <Style>
+                        <FontSize>8pt</FontSize><Format>#,##0.00</Format>
+                        <TextAlign>Right</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=Fields!TotalWeight.Value/IIf(Fields!Qty.Value=0,1,Fields!Qty.Value)*2.20462262</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="tb186">
+                      <Style>
+                        <FontSize>8pt</FontSize><Format>#,##0.0</Format>
+                        <TextAlign>Right</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=Fields!TotalWeight.Value*2.20462262</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="tb187">
+                      <Style>
+                        <FontSize>8pt</FontSize>
+                        <TextAlign>Left</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=IIf(Val(Fields!EndPrep.Value)&gt;0,"COUPLER","STD")</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="tb188">
+                      <Style>
+                        <FontSize>8pt</FontSize>
+                        <TextAlign>Left</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=Fields!ItemDesc.Value</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+              </TableCells>
+              <Height>0.5cm</Height>
+            </TableRow>
+          </TableRows>
+          <Sorting>
+            <SortBy>
+              <SortExpression>=Fields!Diameter.Value</SortExpression>
+              <Direction>Ascending</Direction>
+            </SortBy>
+            <SortBy>
+              <SortExpression>=Fields!TotalLength.Value/IIf(Fields!Qty.Value=0,1,Fields!Qty.Value)</SortExpression>
+              <Direction>Descending</Direction>
+            </SortBy>
+          </Sorting>
+        </Details>
+        <Header>
+          <TableRows>
+            <TableRow>
+              <TableCells>
+                <TableCell><ColSpan>8</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="tb169">
+                      <Style>
+                        <FontSize>9pt</FontSize><FontWeight>700</FontWeight>
+                        <TextAlign>Left</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>="Job ID: " &amp; First(Fields!JobID.Value)</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+              </TableCells>
+              <Height>0.5cm</Height>
+            </TableRow>
+            <TableRow>
+              <TableCells>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="tb189">
+                      <Style><BorderStyle><Top>Solid</Top><Bottom>Solid</Bottom></BorderStyle><BackgroundColor>#F2F2F2</BackgroundColor>
+                        <FontSize>8pt</FontSize><FontWeight>700</FontWeight>
+                        <TextAlign>Left</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>Size</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="tb190">
+                      <Style><BorderStyle><Top>Solid</Top><Bottom>Solid</Bottom></BorderStyle><BackgroundColor>#F2F2F2</BackgroundColor>
+                        <FontSize>8pt</FontSize><FontWeight>700</FontWeight>
+                        <TextAlign>Left</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>Grade</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="tb191">
+                      <Style><BorderStyle><Top>Solid</Top><Bottom>Solid</Bottom></BorderStyle><BackgroundColor>#F2F2F2</BackgroundColor>
+                        <FontSize>8pt</FontSize><FontWeight>700</FontWeight>
+                        <TextAlign>Right</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>Qty</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="tb192">
+                      <Style><BorderStyle><Top>Solid</Top><Bottom>Solid</Bottom></BorderStyle><BackgroundColor>#F2F2F2</BackgroundColor>
+                        <FontSize>8pt</FontSize><FontWeight>700</FontWeight>
+                        <TextAlign>Right</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>Length (ft-in)</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="tb193">
+                      <Style><BorderStyle><Top>Solid</Top><Bottom>Solid</Bottom></BorderStyle><BackgroundColor>#F2F2F2</BackgroundColor>
+                        <FontSize>8pt</FontSize><FontWeight>700</FontWeight>
+                        <TextAlign>Right</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>Unit Wt (lb)</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="tb194">
+                      <Style><BorderStyle><Top>Solid</Top><Bottom>Solid</Bottom></BorderStyle><BackgroundColor>#F2F2F2</BackgroundColor>
+                        <FontSize>8pt</FontSize><FontWeight>700</FontWeight>
+                        <TextAlign>Right</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>Total Wt (lb)</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="tb195">
+                      <Style><BorderStyle><Top>Solid</Top><Bottom>Solid</Bottom></BorderStyle><BackgroundColor>#F2F2F2</BackgroundColor>
+                        <FontSize>8pt</FontSize><FontWeight>700</FontWeight>
+                        <TextAlign>Left</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>End Preps</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="tb196">
+                      <Style><BorderStyle><Top>Solid</Top><Bottom>Solid</Bottom></BorderStyle><BackgroundColor>#F2F2F2</BackgroundColor>
+                        <FontSize>8pt</FontSize><FontWeight>700</FontWeight>
+                        <TextAlign>Left</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>Item Description</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+              </TableCells>
+              <Height>0.6cm</Height>
+            </TableRow>
+          </TableRows>
+          <RepeatOnNewPage>true</RepeatOnNewPage>
+        </Header>
+        <Footer>
+          <TableRows>
+            <TableRow>
+              <TableCells>
+                <TableCell><ColSpan>2</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="tb176">
+                      <Style><BorderStyle><Top>Solid</Top><Bottom>Solid</Bottom></BorderStyle>
+                        <FontSize>9pt</FontSize><FontWeight>700</FontWeight>
+                        <TextAlign>Right</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>JOB TOTAL:</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="tb177">
+                      <Style><BorderStyle><Top>Solid</Top><Bottom>Solid</Bottom></BorderStyle>
+                        <FontSize>9pt</FontSize><FontWeight>700</FontWeight><Format>#,##0</Format>
+                        <TextAlign>Right</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=Sum(Fields!Qty.Value)</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell><ColSpan>2</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="tb178">
+                      <Style><BorderStyle><Top>Solid</Top><Bottom>Solid</Bottom></BorderStyle>
+                        <FontSize>8pt</FontSize>
+                        <TextAlign>Left</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value></Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell>
+                  <ReportItems>
+                    <Textbox Name="tb179">
+                      <Style><BorderStyle><Top>Solid</Top><Bottom>Solid</Bottom></BorderStyle>
+                        <FontSize>9pt</FontSize><FontWeight>700</FontWeight><Format>#,##0.0</Format>
+                        <TextAlign>Right</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=Sum(Fields!TotalWeight.Value)*2.20462262</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+                <TableCell><ColSpan>2</ColSpan>
+                  <ReportItems>
+                    <Textbox Name="tb180">
+                      <Style><BorderStyle><Top>Solid</Top><Bottom>Solid</Bottom></BorderStyle>
+                        <FontSize>9pt</FontSize><FontWeight>700</FontWeight>
+                        <TextAlign>Left</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>lb</Value>
+                    </Textbox>
+                  </ReportItems>
+                </TableCell>
+              </TableCells>
+              <Height>0.6cm</Height>
+            </TableRow>
+          </TableRows>
+        </Footer>
+        <TableColumns>
+          <TableColumn>
+            <Width>1.4cm</Width>
+          </TableColumn>
+          <TableColumn>
+            <Width>2.1cm</Width>
+          </TableColumn>
+          <TableColumn>
+            <Width>1.3cm</Width>
+          </TableColumn>
+          <TableColumn>
+            <Width>2.2cm</Width>
+          </TableColumn>
+          <TableColumn>
+            <Width>1.9cm</Width>
+          </TableColumn>
+          <TableColumn>
+            <Width>2.2cm</Width>
+          </TableColumn>
+          <TableColumn>
+            <Width>2.0cm</Width>
+          </TableColumn>
+          <TableColumn>
+            <Width>5.95cm</Width>
+          </TableColumn>
+        </TableColumns>
+      </Table>
+    </ReportItems>
+    <Height>3cm</Height>
+  </Body>
+  <PageHeader>
+    <ReportItems><Textbox Name="tb197">
+                      <Top>0cm</Top>
+                      <Left>0cm</Left>
+                      <Width>13cm</Width>
+                      <Height>0.8cm</Height>
+                      <Style>
+                        <FontSize>14pt</FontSize><FontWeight>700</FontWeight>
+                        <TextAlign>Left</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>Reinforcement schedule</Value>
+                    </Textbox><Textbox Name="tb198">
+                      <Top>0.9cm</Top>
+                      <Left>0cm</Left>
+                      <Width>13cm</Width>
+                      <Height>0.45cm</Height>
+                      <Style>
+                        <FontSize>8pt</FontSize>
+                        <TextAlign>Left</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>="Project: " &amp; Parameters!Project_Name.Value</Value>
+                    </Textbox><Textbox Name="tb199">
+                      <Top>1.35cm</Top>
+                      <Left>0cm</Left>
+                      <Width>13cm</Width>
+                      <Height>0.45cm</Height>
+                      <Style>
+                        <FontSize>8pt</FontSize>
+                        <TextAlign>Left</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>="Drawn by: " &amp; Parameters!Edited_By.Value</Value>
+                    </Textbox><Textbox Name="tb200">
+                      <Top>1.8cm</Top>
+                      <Left>0cm</Left>
+                      <Width>13cm</Width>
+                      <Height>0.45cm</Height>
+                      <Style>
+                        <FontSize>8pt</FontSize>
+                        <TextAlign>Left</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=System.String.Format("Date: {0:d}  /  {1}",Parameters!Date.Value,Parameters!Time.Value)</Value>
+                    </Textbox><Textbox Name="tb201">
+                      <Top>2.25cm</Top>
+                      <Left>0cm</Left>
+                      <Width>13cm</Width>
+                      <Height>0.45cm</Height>
+                      <Style>
+                        <FontSize>8pt</FontSize>
+                        <TextAlign>Left</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=Parameters!Note.Value</Value>
+                    </Textbox>
+      <Image Name="Logo">
+        <Top>0cm</Top>
+        <Left>14.5cm</Left>
+        <Width>4.5cm</Width>
+        <Height>1.6cm</Height>
+        <Sizing>FitProportional</Sizing>
+        <Visibility>
+          <Hidden>=Parameters!Display_Logo.Value=false</Hidden>
+        </Visibility>
+        <MIMEType/>
+        <Source>External</Source>
+        <Style/>
+        <Value>="file:///" + Parameters!Company_Logo.Value</Value>
+      </Image>
+      <Line Name="HdrLine">
+        <Top>2.8cm</Top>
+        <Width>19.05cm</Width>
+        <Style>
+          <BorderStyle>
+            <Default>Solid</Default>
+          </BorderStyle>
+          <BorderWidth>
+            <Default>0.5pt</Default>
+          </BorderWidth>
+        </Style>
+        <Height>0cm</Height>
+      </Line>
+    </ReportItems>
+    <Height>3cm</Height>
+    <PrintOnFirstPage>true</PrintOnFirstPage>
+    <PrintOnLastPage>true</PrintOnLastPage>
+  </PageHeader>
+  <PageFooter>
+    <ReportItems>
+      <Line Name="FtrLine">
+        <Top>0.05cm</Top>
+        <Width>19.05cm</Width>
+        <Style>
+          <BorderStyle>
+            <Default>Solid</Default>
+          </BorderStyle>
+          <BorderWidth>
+            <Default>0.5pt</Default>
+          </BorderWidth>
+        </Style>
+        <Height>0cm</Height>
+      </Line><Textbox Name="tb202">
+                      <Top>0.1cm</Top>
+                      <Left>0cm</Left>
+                      <Width>12cm</Width>
+                      <Height>0.4cm</Height>
+                      <Style>
+                        <FontSize>7pt</FontSize>
+                        <TextAlign>Left</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=Parameters!Company_Name.Value</Value>
+                    </Textbox><Textbox Name="tb203">
+                      <Top>0.5cm</Top>
+                      <Left>0cm</Left>
+                      <Width>12cm</Width>
+                      <Height>0.4cm</Height>
+                      <Style>
+                        <FontSize>7pt</FontSize>
+                        <TextAlign>Left</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=Parameters!Company_Address.Value</Value>
+                    </Textbox><Textbox Name="tb204">
+                      <Top>0.9cm</Top>
+                      <Left>0cm</Left>
+                      <Width>12cm</Width>
+                      <Height>0.4cm</Height>
+                      <Style>
+                        <FontSize>7pt</FontSize>
+                        <TextAlign>Left</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>=Parameters!Telephone_Number.Value + "  " + Parameters!E_Mail.Value</Value>
+                    </Textbox><Textbox Name="tb205">
+                      <Top>0.1cm</Top>
+                      <Left>12.5cm</Left>
+                      <Width>6.5cm</Width>
+                      <Height>0.45cm</Height>
+                      <Style>
+                        <FontSize>8pt</FontSize>
+                        <TextAlign>Right</TextAlign>
+                        <VerticalAlign>Middle</VerticalAlign>
+                        <PaddingLeft>2pt</PaddingLeft>
+                        <PaddingRight>2pt</PaddingRight>
+                      </Style>
+                      <CanGrow>true</CanGrow>
+                      <Value>="Page " &amp; (Globals!PageNumber+Parameters!PageNo_1.Value-1) &amp; " of " &amp; (Globals!TotalPages+Parameters!PageNo_1.Value-1)</Value>
+                    </Textbox>
+    </ReportItems>
+    <Height>1.4cm</Height>
+    <PrintOnFirstPage>true</PrintOnFirstPage>
+    <PrintOnLastPage>true</PrintOnLastPage>
+  </PageFooter>
+  <CodeModules>
+    <CodeModule>NemNET_Interfaces, Version=2011.0.0.0, Culture=neutral, PublicKeyToken=null</CodeModule>
+  </CodeModules>
+</Report>

@@ -1,0 +1,9 @@
+{
+  "allplan_version": "2027",
+  "xml_root": "C:\\ProgramData\\Nemetschek\\Allplan\\2027\\Etc\\Xml",
+  "reports_root": "C:\\ProgramData\\Nemetschek\\Allplan\\2027\\Etc\\Reports",
+  "preferred_attribute_files": [
+    "AttributeDefinitionCollectionAllplan_en.xml",
+    "AttributeDefinitionCollectionAllplan2_en.xml"
+  ]
+}

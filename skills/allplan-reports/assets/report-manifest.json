@@ -1,0 +1,418 @@
+{
+  "report_count": 26,
+  "reports": [
+    {
+      "path": "assets/reports/Reinforcement schedule - Release (Imperial).rdlc",
+      "source_archive": "Rebar test 5a-5g.zip",
+      "source_member": "Rebar test 5g - full report with header and footer.rdlc",
+      "bytes": 38078,
+      "sha256": "9db58f3e4c6b19d45660314bc4abebf87ac1130b144c8a17f515e6934db5ca78",
+      "status": "user-confirmed prior Allplan run; restored from identical test 5g",
+      "static_check": {
+        "file": "assets/reports/Reinforcement schedule - Release (Imperial).rdlc",
+        "static_valid": true,
+        "errors": [],
+        "warnings": [],
+        "allplan_runtime_tested": false,
+        "limits": "Not XSD validation, expression evaluation, quantity validation, or rendering."
+      }
+    },
+    {
+      "path": "assets/reports/fixtures/Cast-In-MTO.rdlc",
+      "bytes": 35344,
+      "sha256": "ad5f780680b0ff999df5a8289957e4a0b8ae7cb39590c6c80e38c6023007645e",
+      "status": "user-supplied current source; static checks only; Allplan runtime unconfirmed",
+      "static_check": {
+        "file": "assets/reports/fixtures/Cast-In-MTO.rdlc",
+        "static_valid": true,
+        "errors": [],
+        "warnings": [],
+        "allplan_runtime_tested": false,
+        "limits": "Not XSD validation, expression evaluation, quantity validation, or rendering."
+      },
+      "source_upload": "Cast-In-MTO.rdlc"
+    },
+    {
+      "path": "assets/reports/fixtures/Ship-Loose-MTO.rdlc",
+      "bytes": 35347,
+      "sha256": "0a555b5bad7ba4cefdee09d90b30bbefc004dea0c56df4248ce4c7c2393af34c",
+      "status": "user-supplied current source; static checks only; Allplan runtime unconfirmed",
+      "static_check": {
+        "file": "assets/reports/fixtures/Ship-Loose-MTO.rdlc",
+        "static_valid": true,
+        "errors": [],
+        "warnings": [],
+        "allplan_runtime_tested": false,
+        "limits": "Not XSD validation, expression evaluation, quantity validation, or rendering."
+      },
+      "source_upload": "Ship-Loose-MTO.rdlc"
+    },
+    {
+      "path": "assets/reports/fixtures/Trench-takeoff.rdlc",
+      "bytes": 29143,
+      "sha256": "171c2d9cfae2cf2baa57bb9bde12a8740b061e8f906a10136aaed616d2eaf834",
+      "status": "user-supplied current source; static checks only; Allplan runtime unconfirmed",
+      "static_check": {
+        "file": "assets/reports/fixtures/Trench-takeoff.rdlc",
+        "static_valid": true,
+        "errors": [],
+        "warnings": [],
+        "allplan_runtime_tested": false,
+        "limits": "Not XSD validation, expression evaluation, quantity validation, or rendering."
+      },
+      "source_upload": "user attachment; renamed and title made generic for confidentiality"
+    },
+    {
+      "path": "assets/reports/legacy-diagnostics/fixed-set/Rebar test 3 - numeric fields and imperial (fixed).rdlc",
+      "source_archive": "Rebar fixed set.zip",
+      "source_member": "Rebar test 3 - numeric fields and imperial (fixed).rdlc",
+      "bytes": 16992,
+      "sha256": "49da80feed97b0fd9c125facea94d5e030181ba2859da91d97c78a1a443146f2",
+      "status": "legacy diagnostic; superseded, not production baseline",
+      "static_check": {
+        "file": "assets/reports/legacy-diagnostics/fixed-set/Rebar test 3 - numeric fields and imperial (fixed).rdlc",
+        "static_valid": true,
+        "errors": [],
+        "warnings": [],
+        "allplan_runtime_tested": false,
+        "limits": "Not XSD validation, expression evaluation, quantity validation, or rendering."
+      }
+    },
+    {
+      "path": "assets/reports/legacy-diagnostics/fixed-set/Rebar test 4 - release grouping and totals (fixed).rdlc",
+      "source_archive": "Rebar fixed set.zip",
+      "source_member": "Rebar test 4 - release grouping and totals (fixed).rdlc",
+      "bytes": 28452,
+      "sha256": "9b4f2bd61069bfe664b29cd353e11cd0c7974143bbf3512f4f3cff4183349f5e",
+      "status": "legacy diagnostic; superseded, not production baseline",
+      "static_check": {
+        "file": "assets/reports/legacy-diagnostics/fixed-set/Rebar test 4 - release grouping and totals (fixed).rdlc",
+        "static_valid": true,
+        "errors": [],
+        "warnings": [],
+        "allplan_runtime_tested": false,
+        "limits": "Not XSD validation, expression evaluation, quantity validation, or rendering."
+      }
+    },
+    {
+      "path": "assets/reports/legacy-diagnostics/fixed-set/Reinforcement schedule - Release (Imperial).rdlc",
+      "source_archive": "Rebar fixed set.zip",
+      "source_member": "Reinforcement schedule - Release (Imperial).rdlc",
+      "bytes": 38801,
+      "sha256": "c63ddc2ce72f81f8331b3d694b7fe0a6bf4bd9ef782031b299c7b944472efa67",
+      "status": "legacy diagnostic; superseded, not production baseline",
+      "static_check": {
+        "file": "assets/reports/legacy-diagnostics/fixed-set/Reinforcement schedule - Release (Imperial).rdlc",
+        "static_valid": true,
+        "errors": [],
+        "warnings": [],
+        "allplan_runtime_tested": false,
+        "limits": "Not XSD validation, expression evaluation, quantity validation, or rendering."
+      }
+    },
+    {
+      "path": "assets/reports/legacy-diagnostics/series-3/Rebar test 3a - new attributes as text.rdlc",
+      "source_archive": "Rebar test 3a-3e.zip",
+      "source_member": "Rebar test 3a - new attributes as text.rdlc",
+      "bytes": 17464,
+      "sha256": "a35d775f3538c829fd0496cbc7b9131ae99896c5348f59ad1a0d8c82d3ad3054",
+      "status": "legacy diagnostic; superseded, not production baseline",
+      "static_check": {
+        "file": "assets/reports/legacy-diagnostics/series-3/Rebar test 3a - new attributes as text.rdlc",
+        "static_valid": true,
+        "errors": [],
+        "warnings": [],
+        "allplan_runtime_tested": false,
+        "limits": "Not XSD validation, expression evaluation, quantity validation, or rendering."
+      }
+    },
+    {
+      "path": "assets/reports/legacy-diagnostics/series-3/Rebar test 3b - typed number fields.rdlc",
+      "source_archive": "Rebar test 3a-3e.zip",
+      "source_member": "Rebar test 3b - typed number fields.rdlc",
+      "bytes": 17463,
+      "sha256": "3effa9787061e163fa1e49d62c19ee54d5d03bf26a63a5d51a029b5ca2846393",
+      "status": "legacy diagnostic; superseded, not production baseline",
+      "static_check": {
+        "file": "assets/reports/legacy-diagnostics/series-3/Rebar test 3b - typed number fields.rdlc",
+        "static_valid": true,
+        "errors": [],
+        "warnings": [],
+        "allplan_runtime_tested": false,
+        "limits": "Not XSD validation, expression evaluation, quantity validation, or rendering."
+      }
+    },
+    {
+      "path": "assets/reports/legacy-diagnostics/series-3/Rebar test 3c - simple math.rdlc",
+      "source_archive": "Rebar test 3a-3e.zip",
+      "source_member": "Rebar test 3c - simple math.rdlc",
+      "bytes": 20181,
+      "sha256": "a57f19ed80b1d0cef0eb3b774fee427140b789db678128981e3b772ff9b67a9a",
+      "status": "legacy diagnostic; superseded, not production baseline",
+      "static_check": {
+        "file": "assets/reports/legacy-diagnostics/series-3/Rebar test 3c - simple math.rdlc",
+        "static_valid": true,
+        "errors": [],
+        "warnings": [],
+        "allplan_runtime_tested": false,
+        "limits": "Not XSD validation, expression evaluation, quantity validation, or rendering."
+      }
+    },
+    {
+      "path": "assets/reports/legacy-diagnostics/series-3/Rebar test 3d - ft-in formula.rdlc",
+      "source_archive": "Rebar test 3a-3e.zip",
+      "source_member": "Rebar test 3d - ft-in formula.rdlc",
+      "bytes": 23301,
+      "sha256": "565bb9a6c18e7d5fb1ff2c47dc7bb579482beda2c092b6da1914b519779a6531",
+      "status": "legacy diagnostic; superseded, not production baseline",
+      "static_check": {
+        "file": "assets/reports/legacy-diagnostics/series-3/Rebar test 3d - ft-in formula.rdlc",
+        "static_valid": true,
+        "errors": [],
+        "warnings": [],
+        "allplan_runtime_tested": false,
+        "limits": "Not XSD validation, expression evaluation, quantity validation, or rendering."
+      }
+    },
+    {
+      "path": "assets/reports/legacy-diagnostics/series-3/Rebar test 3e - cell styling.rdlc",
+      "source_archive": "Rebar test 3a-3e.zip",
+      "source_member": "Rebar test 3e - cell styling.rdlc",
+      "bytes": 27529,
+      "sha256": "94afc817984ac02188e5f48fc61211f6037afb1ac7b9ba3c03ce7823d6b47441",
+      "status": "legacy diagnostic; superseded, not production baseline",
+      "static_check": {
+        "file": "assets/reports/legacy-diagnostics/series-3/Rebar test 3e - cell styling.rdlc",
+        "static_valid": true,
+        "errors": [],
+        "warnings": [],
+        "allplan_runtime_tested": false,
+        "limits": "Not XSD validation, expression evaluation, quantity validation, or rendering."
+      }
+    },
+    {
+      "path": "assets/reports/legacy-diagnostics/series-4/Rebar test 4a - release group only.rdlc",
+      "source_archive": "Rebar test 4a-4g.zip",
+      "source_member": "Rebar test 4a - release group only.rdlc",
+      "bytes": 18309,
+      "sha256": "cb1e27906d5daf4fc3efcee3cc63e09a81e46a85e93c6286d9fc0e1231cbf6bd",
+      "status": "legacy diagnostic; superseded, not production baseline; corrected 4a user-confirmed working",
+      "static_check": {
+        "file": "assets/reports/legacy-diagnostics/series-4/Rebar test 4a - release group only.rdlc",
+        "static_valid": true,
+        "errors": [],
+        "warnings": [],
+        "allplan_runtime_tested": false,
+        "limits": "Not XSD validation, expression evaluation, quantity validation, or rendering."
+      }
+    },
+    {
+      "path": "assets/reports/legacy-diagnostics/series-4/Rebar test 4b - plus combined item rows.rdlc",
+      "source_archive": "Rebar test 4a-4g.zip",
+      "source_member": "Rebar test 4b - plus combined item rows.rdlc",
+      "bytes": 18893,
+      "sha256": "1a630b96045ca8ef62de86dce78cc2e634c0dd3c1e7390b9b98665075872e352",
+      "status": "legacy diagnostic; superseded, not production baseline; combines placements, rejected requirement",
+      "static_check": {
+        "file": "assets/reports/legacy-diagnostics/series-4/Rebar test 4b - plus combined item rows.rdlc",
+        "static_valid": true,
+        "errors": [],
+        "warnings": [],
+        "allplan_runtime_tested": false,
+        "limits": "Not XSD validation, expression evaluation, quantity validation, or rendering."
+      }
+    },
+    {
+      "path": "assets/reports/legacy-diagnostics/series-4/Rebar test 4c - plus sorting.rdlc",
+      "source_archive": "Rebar test 4a-4g.zip",
+      "source_member": "Rebar test 4c - plus sorting.rdlc",
+      "bytes": 19337,
+      "sha256": "fd09762ec785b20d7d1748940065f0bf1c604defb25296b06bf2ad54b33553d7",
+      "status": "legacy diagnostic; superseded, not production baseline; user reported blank output",
+      "static_check": {
+        "file": "assets/reports/legacy-diagnostics/series-4/Rebar test 4c - plus sorting.rdlc",
+        "static_valid": true,
+        "errors": [],
+        "warnings": [],
+        "allplan_runtime_tested": false,
+        "limits": "Not XSD validation, expression evaluation, quantity validation, or rendering."
+      }
+    },
+    {
+      "path": "assets/reports/legacy-diagnostics/series-4/Rebar test 4d - plus length grouping and sort.rdlc",
+      "source_archive": "Rebar test 4a-4g.zip",
+      "source_member": "Rebar test 4d - plus length grouping and sort.rdlc",
+      "bytes": 19719,
+      "sha256": "1655f58d776a7dd3d2decfc6d70a9423de5b83e1243312327b1567236e5ad065",
+      "status": "legacy diagnostic; superseded, not production baseline",
+      "static_check": {
+        "file": "assets/reports/legacy-diagnostics/series-4/Rebar test 4d - plus length grouping and sort.rdlc",
+        "static_valid": true,
+        "errors": [],
+        "warnings": [],
+        "allplan_runtime_tested": false,
+        "limits": "Not XSD validation, expression evaluation, quantity validation, or rendering."
+      }
+    },
+    {
+      "path": "assets/reports/legacy-diagnostics/series-4/Rebar test 4e - plus release subtotal.rdlc",
+      "source_archive": "Rebar test 4a-4g.zip",
+      "source_member": "Rebar test 4e - plus release subtotal.rdlc",
+      "bytes": 23610,
+      "sha256": "62befd3b390721873fe81015272604186a3fe073caae02ec38474a7403f179f8",
+      "status": "legacy diagnostic; superseded, not production baseline",
+      "static_check": {
+        "file": "assets/reports/legacy-diagnostics/series-4/Rebar test 4e - plus release subtotal.rdlc",
+        "static_valid": true,
+        "errors": [],
+        "warnings": [],
+        "allplan_runtime_tested": false,
+        "limits": "Not XSD validation, expression evaluation, quantity validation, or rendering."
+      }
+    },
+    {
+      "path": "assets/reports/legacy-diagnostics/series-4/Rebar test 4f - plus job total.rdlc",
+      "source_archive": "Rebar test 4a-4g.zip",
+      "source_member": "Rebar test 4f - plus job total.rdlc",
+      "bytes": 27614,
+      "sha256": "6bce732b45a641d38b9589cc1adfaf6c34cdef6a64c14d8933af568c2d76928d",
+      "status": "legacy diagnostic; superseded, not production baseline",
+      "static_check": {
+        "file": "assets/reports/legacy-diagnostics/series-4/Rebar test 4f - plus job total.rdlc",
+        "static_valid": true,
+        "errors": [],
+        "warnings": [],
+        "allplan_runtime_tested": false,
+        "limits": "Not XSD validation, expression evaluation, quantity validation, or rendering."
+      }
+    },
+    {
+      "path": "assets/reports/legacy-diagnostics/series-4/Rebar test 4g - plus Job ID row.rdlc",
+      "source_archive": "Rebar test 4a-4g.zip",
+      "source_member": "Rebar test 4g - plus Job ID row.rdlc",
+      "bytes": 28480,
+      "sha256": "d8cd9c52da5682b7c30e4787e2c4ab1f8e7e8692fd124b842aeb65e60324eac1",
+      "status": "legacy diagnostic; superseded, not production baseline",
+      "static_check": {
+        "file": "assets/reports/legacy-diagnostics/series-4/Rebar test 4g - plus Job ID row.rdlc",
+        "static_valid": true,
+        "errors": [],
+        "warnings": [],
+        "allplan_runtime_tested": false,
+        "limits": "Not XSD validation, expression evaluation, quantity validation, or rendering."
+      }
+    },
+    {
+      "path": "assets/reports/verified-tests/Rebar test 5a - release sort.rdlc",
+      "source_archive": "Rebar test 5a-5g.zip",
+      "source_member": "Rebar test 5a - release sort.rdlc",
+      "bytes": 18527,
+      "sha256": "7db2fe228e10d8d7c47cc94ba207fa49190ccec2700ef63236649b5cbb0b6131",
+      "status": "user-confirmed prior Allplan run",
+      "static_check": {
+        "file": "assets/reports/verified-tests/Rebar test 5a - release sort.rdlc",
+        "static_valid": true,
+        "errors": [],
+        "warnings": [],
+        "allplan_runtime_tested": false,
+        "limits": "Not XSD validation, expression evaluation, quantity validation, or rendering."
+      }
+    },
+    {
+      "path": "assets/reports/verified-tests/Rebar test 5b - row sort by size.rdlc",
+      "source_archive": "Rebar test 5a-5g.zip",
+      "source_member": "Rebar test 5b - row sort by size.rdlc",
+      "bytes": 18517,
+      "sha256": "c56459750a9381998f17b9efb13050c804caa6e378b3f941299e7f811460b61f",
+      "status": "user-confirmed prior Allplan run",
+      "static_check": {
+        "file": "assets/reports/verified-tests/Rebar test 5b - row sort by size.rdlc",
+        "static_valid": true,
+        "errors": [],
+        "warnings": [],
+        "allplan_runtime_tested": false,
+        "limits": "Not XSD validation, expression evaluation, quantity validation, or rendering."
+      }
+    },
+    {
+      "path": "assets/reports/verified-tests/Rebar test 5c - row sort by size and length.rdlc",
+      "source_archive": "Rebar test 5a-5g.zip",
+      "source_member": "Rebar test 5c - row sort by size and length.rdlc",
+      "bytes": 18728,
+      "sha256": "839b9cf8eb71f7ce68e168fd2ba6a34bd4a71b265d4f72a0871d1ddc26f8c1a8",
+      "status": "user-confirmed prior Allplan run",
+      "static_check": {
+        "file": "assets/reports/verified-tests/Rebar test 5c - row sort by size and length.rdlc",
+        "static_valid": true,
+        "errors": [],
+        "warnings": [],
+        "allplan_runtime_tested": false,
+        "limits": "Not XSD validation, expression evaluation, quantity validation, or rendering."
+      }
+    },
+    {
+      "path": "assets/reports/verified-tests/Rebar test 5d - plus release subtotal.rdlc",
+      "source_archive": "Rebar test 5a-5g.zip",
+      "source_member": "Rebar test 5d - plus release subtotal.rdlc",
+      "bytes": 22623,
+      "sha256": "7882a83c18663ee5c15ba4f205d8a4749e111dcb780edc8eb2468449c4634f9e",
+      "status": "user-confirmed prior Allplan run",
+      "static_check": {
+        "file": "assets/reports/verified-tests/Rebar test 5d - plus release subtotal.rdlc",
+        "static_valid": true,
+        "errors": [],
+        "warnings": [],
+        "allplan_runtime_tested": false,
+        "limits": "Not XSD validation, expression evaluation, quantity validation, or rendering."
+      }
+    },
+    {
+      "path": "assets/reports/verified-tests/Rebar test 5e - plus job total.rdlc",
+      "source_archive": "Rebar test 5a-5g.zip",
+      "source_member": "Rebar test 5e - plus job total.rdlc",
+      "bytes": 26636,
+      "sha256": "c9241c7f590df049e949a066afa09cb88eb9c1d2c8a37ac6dbd0b4d97b17e10a",
+      "status": "user-confirmed prior Allplan run",
+      "static_check": {
+        "file": "assets/reports/verified-tests/Rebar test 5e - plus job total.rdlc",
+        "static_valid": true,
+        "errors": [],
+        "warnings": [],
+        "allplan_runtime_tested": false,
+        "limits": "Not XSD validation, expression evaluation, quantity validation, or rendering."
+      }
+    },
+    {
+      "path": "assets/reports/verified-tests/Rebar test 5f - plus Job ID row.rdlc",
+      "source_archive": "Rebar test 5a-5g.zip",
+      "source_member": "Rebar test 5f - plus Job ID row.rdlc",
+      "bytes": 27502,
+      "sha256": "d37adbb6b74086e8360c5039654436e672f034107b94eb381067b6defb668b58",
+      "status": "user-confirmed prior Allplan run",
+      "static_check": {
+        "file": "assets/reports/verified-tests/Rebar test 5f - plus Job ID row.rdlc",
+        "static_valid": true,
+        "errors": [],
+        "warnings": [],
+        "allplan_runtime_tested": false,
+        "limits": "Not XSD validation, expression evaluation, quantity validation, or rendering."
+      }
+    },
+    {
+      "path": "assets/reports/verified-tests/Rebar test 5g - full report with header and footer.rdlc",
+      "source_archive": "Rebar test 5a-5g.zip",
+      "source_member": "Rebar test 5g - full report with header and footer.rdlc",
+      "bytes": 38078,
+      "sha256": "9db58f3e4c6b19d45660314bc4abebf87ac1130b144c8a17f515e6934db5ca78",
+      "status": "user-confirmed prior Allplan run",
+      "static_check": {
+        "file": "assets/reports/verified-tests/Rebar test 5g - full report with header and footer.rdlc",
+        "static_valid": true,
+        "errors": [],
+        "warnings": [],
+        "allplan_runtime_tested": false,
+        "limits": "Not XSD validation, expression evaluation, quantity validation, or rendering."
+      }
+    }
+  ]
+}
